@@ -1,0 +1,6 @@
+name = "lean"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "master"
